@@ -13,9 +13,9 @@ social:
   GitHub: https://github.com/liu052100 || anzhiyu-icon-github
   邮箱: mailto:18574730824@163.com || anzhiyu-icon-envelope
 
-favicon: /favicon.svg
+favicon: /favicon.png
 avatar:
-  img: /img/avatar.svg
+  img: /img/avatar.webp
   effect: false
 
 # 以下都是第三方依赖的功能：对一个个人技术博客没用，且会多发请求，一律关掉
