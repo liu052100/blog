@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+<rect width="800" height="400" rx="20" fill="#f4f7ff"/>
+<text x="400" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#1d2433">让 AI 用浏览器：两种做法</text>
+<rect x="30" y="66" width="352" height="304" rx="16" fill="#fff" stroke="#d6dffb" stroke-width="2"/>
+<text x="206" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#c2503f">普通自动化工具</text>
+<rect x="70" y="120" width="272" height="64" rx="12" fill="#fdeceb"/>
+<text x="206" y="148" text-anchor="middle" font-size="16" fill="#1d2433">另开一个全新的空白浏览器</text>
+<text x="206" y="170" text-anchor="middle" font-size="13" fill="#6b7280">没有你的账号，没有你的设置</text>
+<path d="M206 190 v22 m-8 -8 l8 10 l8 -10" stroke="#c2503f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70" y="222" width="272" height="56" rx="12" fill="#fdeceb"/>
+<text x="206" y="256" text-anchor="middle" font-size="16" fill="#1d2433">每个网站都要重新登录</text>
+<path d="M206 284 v22 m-8 -8 l8 10 l8 -10" stroke="#c2503f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70" y="316" width="272" height="40" rx="12" fill="#fdeceb"/>
+<text x="206" y="342" text-anchor="middle" font-size="15" fill="#1d2433">验证码、两步验证卡住</text>
+<rect x="418" y="66" width="352" height="304" rx="16" fill="#fff" stroke="#425AEF" stroke-width="3"/>
+<text x="594" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#425AEF">ego lite</text>
+<rect x="458" y="120" width="272" height="64" rx="12" fill="#e6ecff"/>
+<text x="594" y="148" text-anchor="middle" font-size="16" fill="#1d2433">就是你平时用的那种浏览器</text>
+<text x="594" y="170" text-anchor="middle" font-size="13" fill="#6b7280">登录状态、书签、扩展可一键导入</text>
+<path d="M594 190 v22 m-8 -8 l8 10 l8 -10" stroke="#425AEF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="458" y="222" width="272" height="56" rx="12" fill="#e6ecff"/>
+<text x="594" y="256" text-anchor="middle" font-size="16" fill="#1d2433">助手直接用你已登录的账号</text>
+<path d="M594 284 v22 m-8 -8 l8 10 l8 -10" stroke="#425AEF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="458" y="316" width="272" height="40" rx="12" fill="#e6ecff"/>
+<text x="594" y="342" text-anchor="middle" font-size="15" fill="#1d2433">在独立空间里干活，不抢你的页面</text>
+</svg>
