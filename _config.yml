@@ -1,6 +1,6 @@
 title: 1e9的江湖生活
 subtitle: ''
-description: ''
+description: AI 工程化实践：Claude Code、MCP、工程效率。有代码，有踩坑，少废话。
 keywords:
 author: 1e9+7
 language: zh-CN
@@ -67,7 +67,7 @@ include:
 exclude:
 ignore:
 
-theme: cactus
+theme: anzhiyu
 
 deploy:
   type: ''

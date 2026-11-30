@@ -6,6 +6,8 @@
     "version": "7.3.0"
   },
   "dependencies": {
+    "anzhiyu-theme-static": "^1.1.10",
+    "clean-css": "^5.3.3",
     "hexo": "^7.3.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
@@ -13,9 +15,17 @@
     "hexo-generator-tag": "^2.0.0",
     "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-marked": "^6.0.0",
+    "hexo-renderer-pug": "^3.0.0",
     "hexo-renderer-stylus": "^3.0.0",
     "hexo-server": "^3.0.0",
+    "hexo-theme-anzhiyu": "^1.7.0",
     "hexo-theme-landscape": "^1.0.0",
-    "stylus": "^0.64.0"
+    "instant.page": "^5.2.0",
+    "medium-zoom": "^1.1.2",
+    "node-snackbar": "^0.1.16",
+    "pjax": "^0.2.8",
+    "stylus": "^0.64.0",
+    "terser": "^5.51.4",
+    "vanilla-lazyload": "^19.1.3"
   }
 }

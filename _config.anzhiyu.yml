@@ -1,0 +1,128 @@
+# 安知鱼（Anzhiyu）主题配置——只写和主题默认值不同的项（主题自带默认值会自动合并）。
+# 2026-11-30 起用于 1e9 的博客；换回 cactus 主题：把 _config.yml 的 theme 改回 cactus 即可。
+
+menu:
+  文章:
+    归档: /archives/ || anzhiyu-icon-box-archive
+    标签: /tags/ || anzhiyu-icon-tags
+  关于:
+    关于本人: /about/ || anzhiyu-icon-paper-plane
+    随便逛逛: javascript:toRandomPost() || anzhiyu-icon-shoe-prints1
+
+social:
+  GitHub: https://github.com/liu052100 || anzhiyu-icon-github
+  邮箱: mailto:18574730824@163.com || anzhiyu-icon-envelope
+
+favicon: /favicon.svg
+avatar:
+  img: /img/avatar.svg
+  effect: false
+
+# 以下都是第三方依赖的功能：对一个个人技术博客没用，且会多发请求，一律关掉
+preloader:
+  enable: false
+nav_music:
+  enable: false
+peoplecanvas:
+  enable: false
+universe:
+  enable: false
+post_head_ai_description:
+  enable: false
+reward:
+  enable: false
+  QR_code: []
+ptool:
+  enable: false
+console:
+  enable: false
+aplayerInject:
+  enable: false
+accesskey:
+  enable: false
+fancybox: false
+medium_zoom: true
+nav:
+  menu: []
+sidebar:
+  nav_menu_project: false
+sharejs:
+  enable: false
+translate:
+  enable: false
+visitorMail:
+  enable: false
+runtimeshow:
+  enable: false
+diytitle:
+  enable: false
+newest_comments:
+  enable: false
+aside:
+  card_weixin:
+    enable: false
+
+error_404:
+  background: /img/covers/cover-1.svg
+
+# 非文章页（关于/归档/标签）不放顶部大图
+default_top_img: false
+# 文章没有写封面时，从这几张本地渐变小图里随机取一张（首页卡片、文章顶部都用）
+cover:
+  default_cover:
+    - /img/covers/cover-1.svg
+    - /img/covers/cover-2.svg
+    - /img/covers/cover-3.svg
+    - /img/covers/cover-4.svg
+    - /img/covers/cover-5.svg
+# 图片加载失败时的兜底图（主题默认是作者的一张动漫图）
+error_img:
+  flink: /img/covers/cover-1.svg
+  post_page: /img/covers/cover-1.svg
+# 标题前缀图标、分隔线图标依赖 Font Awesome 字体（本站没装），不关会显示成方框
+beautify:
+  enable: false
+hr_icon:
+  enable: false
+
+post_copyright:
+  location: ""
+
+home_top:
+  title: 1e9+7
+  subTitle: 把复杂问题压到可解决的规模。
+  siteText: 1e9.uno
+  category:
+    - name: Claude Code
+      path: /tags/Claude-Code/
+      shadow: var(--anzhiyu-shadow-blue)
+      class: blue
+      icon: anzhiyu-icon-dove
+    - name: MCP
+      path: /tags/MCP/
+      shadow: var(--anzhiyu-shadow-red)
+      class: red
+      icon: anzhiyu-icon-fire
+    - name: Codex
+      path: /tags/Codex/
+      shadow: var(--anzhiyu-shadow-green)
+      class: green
+      icon: anzhiyu-icon-book
+  default_descr: 实战笔记：有代码，有踩坑，少废话。
+  banner:
+    tips: 实战笔记
+    title: AI 工程化实践
+    image: /img/banner.svg
+    link: /archives/
+
+footer:
+  owner:
+    since: 2026
+  custom_text: '<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2026013249号-3</a><a href="https://beian.mps.gov.cn/#/query/webSearch?code=43010202002444" target="_blank" rel="noreferrer" style="margin-left:12px;white-space:nowrap"><img src="/images/beian-gongan.png" alt="" width="14" height="14" style="vertical-align:-2px;margin-right:3px;display:inline">湘公网安备43010202002444号</a>'
+  footerBar:
+    linkList: []
+
+# 第三方脚本（pjax、懒加载、图片放大等）改为从自己服务器加载，不依赖境外/第三方 CDN
+CDN:
+  internal_provider: local
+  third_party_provider: local
