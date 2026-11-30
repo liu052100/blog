@@ -8,6 +8,9 @@ tags:
   - FAQ
 categories:
   - 工具
+copyright_author: 哈雷彗星 (Haleclipse)
+copyright_url: https://linux.do/t/topic/803265
+copyright_info: 本文转载整理自原作者发布的内容，版权归原作者所有，请以原文为准。
 ---
 
 > **原文作者**：哈雷彗星 (Haleclipse) | **来源**：[LINUX DO - 《Claude Code 终极版 FAQ 指南》](https://linux.do/t/topic/803265) | **原始发布日期**：2026-03-11
