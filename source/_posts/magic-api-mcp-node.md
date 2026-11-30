@@ -1,5 +1,6 @@
 ---
 title: magic-api-mcp-node：让 Claude Code 直接操作 magic-api 接口
+cover: /img/covers/magic-api-mcp-node.webp
 date: 2026-05-12 20:00:00
 tags:
   - MCP

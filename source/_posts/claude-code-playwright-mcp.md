@@ -1,5 +1,6 @@
 ---
 title: Playwright MCP：让 Claude Code 直接操控浏览器
+cover: /img/covers/claude-code-playwright-mcp.webp
 date: 2026-04-09 20:00:00
 tags:
   - MCP

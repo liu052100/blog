@@ -1,5 +1,6 @@
 ---
 title: Claude Code MCP 服务与 CCG 工作流总览
+cover: /img/covers/mcp-overview.webp
 date: 2026-03-24 18:00:00
 tags: [Claude Code, MCP, AI, CCG, 工具]
 categories: 工具

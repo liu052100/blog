@@ -1,5 +1,6 @@
 ---
 title: Codex CLI 在 Windows 上的审批与沙箱：一份被新版本推翻的踩坑记录
+cover: /img/covers/codex-windows-approval-sandbox.webp
 date: 2026-09-23 10:30:00
 tags:
   - Codex

@@ -1,5 +1,6 @@
 ---
 title: Claude Code 终极版 FAQ 指南：Windows 安装与常见问题全解
+cover: /img/covers/claude-code-faq-guide.webp
 date: 2026-04-07 18:00:00
 tags:
   - Claude Code

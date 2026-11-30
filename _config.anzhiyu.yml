@@ -112,7 +112,7 @@ home_top:
   banner:
     tips: 实战笔记
     title: AI 工程化实践
-    image: /img/banner.svg
+    image: /img/banner.webp
     link: /archives/
 
 footer:

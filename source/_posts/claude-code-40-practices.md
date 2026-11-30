@@ -1,5 +1,6 @@
 ---
 title: 我好几个月都把 Claude Code 用错了：这 40 个实践彻底改变了我的工作流
+cover: /img/covers/claude-code-40-practices.webp
 date: 2026-03-24 12:00:00
 tags:
   - Claude Code

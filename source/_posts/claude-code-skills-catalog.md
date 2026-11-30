@@ -1,5 +1,6 @@
 ---
 title: Claude Code 的 95 个技能，我按用途整理了一份完整目录
+cover: /img/covers/claude-code-skills-catalog.webp
 date: 2026-03-27 12:00:00
 tags:
   - Claude Code

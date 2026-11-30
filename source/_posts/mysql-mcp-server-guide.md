@@ -1,5 +1,6 @@
 ---
 title: MySQL MCP Server：让 AI 助手直接操作你的数据库
+cover: /img/covers/mysql-mcp-server-guide.webp
 date: 2026-04-07 20:00:00
 tags:
   - MCP

@@ -1,5 +1,6 @@
 ---
 title: 我给 Claude Code 设计了 6 种人格：让 AI 协作变得有点意思
+cover: /img/covers/claude-code-output-styles.webp
 date: 2026-03-24 13:00:00
 tags:
   - Claude Code
