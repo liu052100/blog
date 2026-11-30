@@ -20,4 +20,4 @@ jobs:
           ssh -i ~/.ssh/deploy_key \
             -o StrictHostKeyChecking=no \
             ubuntu@43.139.32.161 \
-            'cd /var/www/hexo && git pull origin master && npm install --prefer-offline && npx hexo generate'
+            'cd /var/www/hexo && git pull origin master && npm install --prefer-offline && rm -f db.json && npx hexo generate'
