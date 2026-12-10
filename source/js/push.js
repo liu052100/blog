@@ -28,22 +28,36 @@
       return say('没有通知权限。可以点地址栏左边的图标，把“通知”改成允许');
     }
     say('正在开启…');
+    let reg, key;
+    const newSub = () => reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
     let sub;
     try {
-      const { key } = await (await fetch('/push/key')).json();
+      ({ key } = await (await fetch('/push/key')).json());
       await navigator.serviceWorker.register('/sw.js');
-      const reg = await navigator.serviceWorker.ready;
-      sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+      reg = await navigator.serviceWorker.ready;
+      sub = await newSub();
     } catch (e) {
       console.error(e);
       return say('浏览器连不上推送服务（国内的 Chrome 很常见），可以换 Edge 或 Firefox 试试');
     }
-    try {
-      await post('/push/subscribe', sub);
-    } catch (e) {
-      console.error(e);
-      await sub.unsubscribe();
-      return say('开启失败，请稍后再试');
+    // 首次订阅时 Google 偶尔会立刻回 410（订阅不存在）：等 3 秒重试，还不行就换新订阅
+    for (let left = 3; ; left--) {
+      try {
+        await post('/push/subscribe', sub);
+        break;
+      } catch (e) {
+        console.error(e);
+        if (!left) {
+          await sub.unsubscribe();
+          return say('开启失败，请稍后再试');
+        }
+        say('正在开启，请稍等…');
+        await new Promise(done => setTimeout(done, 3000));
+        if (left === 2) {
+          await sub.unsubscribe();
+          try { sub = await newSub(); } catch (err) { console.error(err); return say('开启失败，请稍后再试'); }
+        }
+      }
     }
     paint(true);
     say('已开启，有新文章会提醒你');

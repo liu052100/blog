@@ -133,4 +133,4 @@ inject:
     - <link rel="manifest" href="/manifest.json">
     - <link rel="apple-touch-icon" href="/img/push/icon-180.png">
   bottom:
-    - <script defer src="/js/push.js?v=2"></script>
+    - <script defer src="/js/push.js?v=3"></script>
