@@ -1,7 +1,8 @@
-// 导航栏的小铃铛：点一下订阅新文章提醒，再点一下取消
+// 新文章提醒：导航栏的小铃铛（点一下订阅，再点一下取消）+ 文章末尾的订阅提示
 (() => {
   const supported = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
   const say = text => anzhiyu.snackbarShow(text, false, 6000);
+  const TIP = '觉得有用？有新文章时，浏览器会提醒你。';
   let busy = false;
 
   const getSub = async () => {
@@ -15,6 +16,11 @@
   };
 
   const paint = on => {
+    const tip = document.getElementById('push-tip');
+    if (tip) {
+      tip.querySelector('span').textContent = on ? '已开启新文章提醒，下一篇见。' : TIP;
+      tip.querySelector('button').hidden = on;
+    }
     const a = document.querySelector('#push-button a');
     if (!a) return;
     a.title = on ? '已开启新文章提醒，点击关闭' : '开启新文章提醒';
@@ -85,6 +91,18 @@
     }
   };
 
+  // 文章末尾的订阅提示，已经订阅的人不显示
+  const addTip = () => {
+    const article = document.querySelector('#post > #article-container');
+    if (!article || document.getElementById('push-tip')) return;
+    const tip = document.createElement('div');
+    tip.id = 'push-tip';
+    tip.innerHTML = '<span role="status"></span><button type="button">开启提醒</button>';
+    tip.querySelector('button').addEventListener('click', toggle);
+    article.after(tip);
+    paint(false);
+  };
+
   const mount = () => {
     const dice = document.getElementById('randomPost_button');
     if (!dice || document.getElementById('push-button')) return;
@@ -95,7 +113,7 @@
     div.firstChild.addEventListener('click', toggle);
     dice.before(div);
     paint(false);
-    getSub().then(s => s && paint(true)).catch(() => {});
+    getSub().then(s => (s ? paint(true) : addTip())).catch(addTip);
   };
 
   mount();

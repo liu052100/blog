@@ -22,3 +22,9 @@ a.categoryButton.purple { background: linear-gradient(to right, #6a5cff, #b06bff
 @media screen and (max-width: 768px) {
   #local-search-results { max-height: calc(100dvh - 160px); }
 }
+
+/* 文章末尾的订阅提示 */
+#push-tip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 24px 0; padding: 16px 20px; border: var(--style-border-always); border-radius: 12px; background: var(--anzhiyu-secondbg); color: var(--anzhiyu-fontcolor); }
+#push-tip button { padding: 6px 18px; border: 1px solid var(--anzhiyu-main); border-radius: 8px; color: var(--anzhiyu-main); font-weight: 700; cursor: pointer; }
+#push-tip button:hover { background: var(--anzhiyu-main); color: var(--anzhiyu-card-bg); }
+#push-tip button[hidden] { display: none; }

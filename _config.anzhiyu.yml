@@ -144,8 +144,10 @@ local_search:
 # 浏览器推送（新文章提醒）：导航栏小铃铛 + iPhone 添加到主屏幕所需的清单，后端在 push/server.js
 inject:
   head:
-    - <link rel="stylesheet" href="/css/custom.css?v=1">
+    - <link rel="stylesheet" href="/css/custom.css?v=2">
     - <link rel="manifest" href="/manifest.json">
     - <link rel="apple-touch-icon" href="/img/push/icon-180.png">
   bottom:
-    - <script defer src="/js/push.js?v=3"></script>
+    - <script defer src="/js/push.js?v=4"></script>
+    # 访问统计 Umami（服务器 /opt/umami）；不想统计自己：浏览器控制台执行 localStorage.setItem("umami.disabled", 1)
+    - <script defer src="/t/s.js" data-website-id="181f3b3b-4e0a-4062-9f8d-4191b7ed2aca" data-domains="1e9.uno" data-exclude-hash="true"></script>
