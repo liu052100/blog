@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://1e9.uno/sitemap.xml

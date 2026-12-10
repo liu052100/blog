@@ -126,3 +126,11 @@ footer:
 CDN:
   internal_provider: local
   third_party_provider: local
+
+# 浏览器推送（新文章提醒）：导航栏小铃铛 + iPhone 添加到主屏幕所需的清单，后端在 push/server.js
+inject:
+  head:
+    - <link rel="manifest" href="/manifest.json">
+    - <link rel="apple-touch-icon" href="/img/push/icon-180.png">
+  bottom:
+    - <script defer src="/js/push.js"></script>

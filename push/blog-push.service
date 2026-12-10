@@ -1,0 +1,25 @@
+# 安装位置 /etc/systemd/system/blog-push.service；改了 server.js 要 sudo systemctl restart blog-push
+[Unit]
+Description=Blog web push (https://1e9.uno/push/)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/node /var/www/hexo/push/server.js
+Environment=PORT=8099
+Environment=POSTS_FILE=/var/www/hexo/public/posts.json
+Environment=FCM_PROXY=http://127.0.0.1:7898
+DynamicUser=yes
+StateDirectory=blog-push
+StateDirectoryMode=0700
+UMask=0077
+Restart=always
+RestartSec=5
+ProtectHome=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target
