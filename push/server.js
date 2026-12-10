@@ -7,6 +7,9 @@ const path = require('path');
 const http = require('http');
 const crypto = require('crypto');
 
+// 新版 Node 连一个地址默认只等 250 毫秒，到境外推送服务器常常不够，会误报连不上
+require('net').setDefaultAutoSelectFamilyAttemptTimeout(5000);
+
 const SITE = 'https://1e9.uno';
 // IndexNow 的 key 按规定就是公开的（网站根目录有同名 txt），不是密钥
 const INDEXNOW_KEY = '6b292edd23fad16661c6bcc298da47d4';
