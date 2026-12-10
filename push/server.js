@@ -1,6 +1,6 @@
 'use strict';
 // 博客的浏览器推送服务（systemd: blog-push，只听本机，Caddy 把 https://1e9.uno/push/* 转过来）。
-// 盯着 hexo 生成的 public/posts.json：出现新文章就推送给订阅者，并用 IndexNow 通知 Bing 等搜索引擎。
+// 盯着 hexo 生成的 public/posts.json：出现新文章就推送给订阅者，并用 IndexNow 通知 Bing 等搜索引擎、用推送接口通知百度。
 // 订阅者和推送密钥只存在 STATE_DIRECTORY（/var/lib/blog-push），不进仓库。
 const fs = require('fs');
 const path = require('path');
@@ -29,6 +29,7 @@ function main() {
   const DIR = process.env.STATE_DIRECTORY;
   const SUBS = path.join(DIR, 'subs');
   const STATE = path.join(DIR, 'known.json');
+  const BAIDU_DONE = path.join(DIR, 'baidu-done.json');
   const POSTS = process.env.POSTS_FILE;
   fs.mkdirSync(SUBS, { recursive: true });
 
@@ -81,6 +82,31 @@ function main() {
     } catch (e) { console.error('IndexNow 失败', e.message); }
   }
 
+  // 百度给新站的每日额度很小，超额整批拒收，所以一条一条交，交不动就停，下次接着交
+  async function submitBaidu() {
+    try {
+      const tokenFile = path.join(process.env.CREDENTIALS_DIRECTORY || '', 'baidu-token');
+      const posts = readJson(POSTS);
+      if (!process.env.CREDENTIALS_DIRECTORY || !fs.existsSync(tokenFile) || !posts) return;
+      // 百度这个接口只有 http
+      const api = `http://data.zz.baidu.com/urls?site=${SITE}&token=${fs.readFileSync(tokenFile, 'utf8').trim()}`;
+      const done = readJson(BAIDU_DONE) || [];
+      for (const url of [...posts.map(p => p.url), SITE + '/'].filter(u => !done.includes(u))) {
+        const res = await fetch(api, { method: 'POST', headers: { 'content-type': 'text/plain' }, body: url, signal: AbortSignal.timeout(20000) });
+        const out = await res.json();
+        if (out.success !== 1) return console.log(`百度未收 ${url}：${JSON.stringify(out)}`);
+        done.push(url);
+        writeJson(BAIDU_DONE, done);
+        console.log(`百度已收 ${url}，今日剩余 ${out.remain}`);
+      }
+    } catch (e) { console.error('百度提交失败', e.message); }
+  }
+
+  async function tick() {
+    await checkPosts();
+    await submitBaidu();
+  }
+
   async function checkPosts() {
     try {
       const posts = readJson(POSTS);
@@ -98,8 +124,9 @@ function main() {
 
   let timer;
   // 文件变了再等 1 分钟，确保整站页面都已生成完
-  fs.watchFile(POSTS, { interval: 30000 }, () => { clearTimeout(timer); timer = setTimeout(checkPosts, 60000); });
-  checkPosts();
+  fs.watchFile(POSTS, { interval: 30000 }, () => { clearTimeout(timer); timer = setTimeout(tick, 60000); });
+  setInterval(tick, 6 * 3600 * 1000);
+  tick();
 
   async function handle(req) {
     if (req.method === 'GET' && req.url === '/push/key') return [200, { key: vapid.publicKey }];

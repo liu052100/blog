@@ -8,6 +8,8 @@ ExecStart=/usr/bin/node /var/www/hexo/push/server.js
 Environment=PORT=8099
 Environment=POSTS_FILE=/var/www/hexo/public/posts.json
 Environment=FCM_PROXY=http://127.0.0.1:7898
+# 百度推送密钥，只有 root 能读原文件
+LoadCredential=baidu-token:/etc/blog-push/baidu-token
 DynamicUser=yes
 StateDirectory=blog-push
 StateDirectoryMode=0700
