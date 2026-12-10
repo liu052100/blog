@@ -133,6 +133,8 @@ CDN:
   internal_provider: local
   third_party_provider: local
   option:
+    # 主题样式浏览器会缓存 1 小时：改了影响样式的主题设置，把这里的版本号加 1
+    main_css: /css/index.css?v=2
     local_search: /js/search.js?v=2
 
 local_search:
