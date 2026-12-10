@@ -52,7 +52,7 @@
 - name: mattpocock/skills
   url: https://github.com/mattpocock/skills
   level: 可以试试
-  basis: 看过资料
+  basis: 在用
   what: 27 个小技能，管住 AI 写代码：先追问需求、查 bug 不许猜、评审分开看。
   who: 用 AI 长期维护项目的人
   note: 追问没有上限，可能很多；和 Claude Code 自带的 code-review 重名
