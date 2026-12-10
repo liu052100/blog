@@ -1,5 +1,6 @@
 ---
 title: MarkItDown：把 Office 和 PDF 交给 AI 之前，先转成 Markdown
+cover: /img/covers/markitdown-intro.webp
 date: 2026-12-09 10:00:00
 tags:
   - MarkItDown
@@ -19,6 +20,8 @@ categories:
 MarkItDown 是一个 Python 工具，把各种文件转成 Markdown，**给 LLM 和文本分析程序读**。它会保留标题、列表、表格、链接这些结构；Markdown 又是大模型最熟悉的格式，还省 token。
 
 注意它的定位：输出是给机器读的，不是做精美排版给人看的。
+
+![各种文件经 MarkItDown 转成 Markdown，再交给 AI](/images/markitdown-intro/convert.webp)
 
 ## 能转什么
 
@@ -56,6 +59,8 @@ print(md.convert("test.xlsx").markdown)
 
 仓库里还有一个 `markitdown-mcp` 包，提供一个 MCP 工具 `convert_to_markdown(uri)`，支持 `file:`、`http(s):`、`data:` 地址。装好后接进 Claude Code、Claude Desktop 这类支持 MCP 的客户端，对话里丢个文件路径，AI 就能自己读。
 
+![丢个文件路径，markitdown-mcp 转换，AI 自己读](/images/markitdown-intro/mcp.webp)
+
 ```bash
 pip install markitdown-mcp
 markitdown-mcp            # 默认走 STDIO
@@ -72,6 +77,8 @@ markitdown-mcp            # 默认走 STDIO
 7. **录音转文字**：内置的是基础音频转写；视频要靠 Azure Content Understanding。
 
 ## 限制和注意事项
+
+![有文字层的 PDF 能读，扫描件要 OCR](/images/markitdown-intro/scan.webp)
 
 - **扫描件读不出字。** 内置转换只抽 PDF 的文字层。扫描件或文档里的图片文字，要装 `markitdown-ocr` 插件（调用 GPT-4o 这类视觉模型做 OCR），或者走 Azure。
 - **注意数据会不会出本机。** 内置转换器全部本地运行；但图片描述、语音转写、OCR 插件和 Azure 都会把内容发到云端。处理公司文件前先确认合规，只想本地跑就只装需要的可选依赖。
