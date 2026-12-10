@@ -1,7 +1,7 @@
 // 导航栏的小铃铛：点一下订阅新文章提醒，再点一下取消
 (() => {
   const supported = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
-  const say = text => window.anzhiyu?.snackbarShow(text, false, 6000);
+  const say = text => anzhiyu.snackbarShow(text, false, 6000);
   let busy = false;
 
   const getSub = async () => {

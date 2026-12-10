@@ -11,7 +11,7 @@ const SITE = 'https://1e9.uno';
 // IndexNow 的 key 按规定就是公开的（网站根目录有同名 txt），不是密钥
 const INDEXNOW_KEY = '6b292edd23fad16661c6bcc298da47d4';
 const MAX_SUBS = 5000; // shortcut: 每人一个文件、顺序发送，超过几千人再换数据库
-const PUSH_HOSTS = /(^fcm\.googleapis\.com|\.notify\.windows\.com|\.push\.services\.mozilla\.com|\.push\.apple\.com)$/;
+const PUSH_HOSTS = /(^fcm\.googleapis\.com|^jmt17\.google\.com|\.notify\.windows\.com|\.push\.services\.mozilla\.com|\.push\.apple\.com)$/;
 
 // 只允许各浏览器官方的推送地址，防止有人拿本服务去请求任意网址
 function validSub(s) {
@@ -48,7 +48,7 @@ function main() {
     TTL: 3 * 86400,
     timeout: 10000,
     // Google 的推送服务器国内直连不通，只有它走代理
-    proxy: new URL(sub.endpoint).hostname === 'fcm.googleapis.com' ? process.env.FCM_PROXY : undefined,
+    proxy: /\.google(apis)?\.com$/.test(new URL(sub.endpoint).hostname) ? process.env.FCM_PROXY : undefined,
   });
 
   async function broadcast(msg) {
