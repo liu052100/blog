@@ -5,6 +5,7 @@ menu:
   文章:
     归档: /archives/ || anzhiyu-icon-box-archive
     标签: /tags/ || anzhiyu-icon-tags
+    AI 项目雷达: /radar/ || anzhiyu-icon-fire
   关于:
     关于本人: /about/ || anzhiyu-icon-paper-plane
     随便逛逛: javascript:toRandomPost() || anzhiyu-icon-shoe-prints1

@@ -1,0 +1,81 @@
+# AI 项目雷达（/radar/ 页面）。加项目：在下面加一段；新的放前面。
+# level：推荐装 / 可以试试 / 先观望 / 已换掉
+# basis：在用 / 实测过 / 看过资料（没实际用过的必须如实写）
+- name: DBX
+  url: https://github.com/t8y2/dbx
+  level: 推荐装
+  basis: 在用
+  what: 数据库客户端，自带 MCP。AI 直接用你配好的数据库连接，支持 90 多种数据库。
+  who: 平时就要连数据库、想让 AI 一起查的人
+  note: 用桌面端自带的服务时，DBX 要一直开着；生产库请用只读账号连
+  post: /2026/10/10/dbx-mcp-guide/
+- name: T3 Code
+  url: https://github.com/pingdotgg/t3code
+  level: 推荐装
+  basis: 在用
+  what: 把 Claude Code、Codex 等编程助手放进同一个窗口，手机上也能看进度。
+  who: 同时用两个以上编程助手的人
+  note: 早期软件，更新快有毛边；权限默认值要收紧
+  post: /2026/11/30/t3-code-multi-agent/
+- name: ego lite
+  url: https://lite.ego.app/
+  level: 推荐装
+  basis: 在用
+  what: 人和 AI 共用的浏览器。AI 用你已登录的账号干活，不打断你自己看网页。
+  who: 想让 AI 去需要登录的网站查资料、填表的人
+  note: AI 等于以你的身份操作，付款、删除这类动作要让它先问你
+  post: /2026/11/30/ego-lite-intro/
+- name: MarkItDown
+  url: https://github.com/microsoft/markitdown
+  level: 可以试试
+  basis: 看过资料
+  what: 微软开源，把 Word、Excel、PPT、PDF 转成 AI 好读的 Markdown。
+  who: 常把办公文件交给 AI 处理的人
+  note: 扫描件读不出字，要另装 OCR；复杂排版会丢
+  post: /2026/12/09/markitdown-intro/
+- name: Archify
+  url: https://github.com/tt-a1i/archify
+  level: 可以试试
+  basis: 看过资料
+  what: 一句话生成可交互的架构图，也能读代码仓库自动画。
+  who: 要讲架构、做技术汇报、写博客的人
+  note: 输出是近 1MB 的 HTML；要写进 README 还是 Mermaid 合适
+  post: /2026/12/09/design-md-archify/
+- name: awesome-design-md
+  url: https://github.com/VoltAgent/awesome-design-md
+  level: 可以试试
+  basis: 看过资料
+  what: 130 多份知名网站的风格说明，复制一份给 AI，页面就有了统一风格。
+  who: 让 AI 写界面、又嫌它不好看的人
+  note: 是第三方解读，不是官方规范；商用别照搬品牌外观
+  post: /2026/12/09/design-md-archify/
+- name: mattpocock/skills
+  url: https://github.com/mattpocock/skills
+  level: 可以试试
+  basis: 看过资料
+  what: 27 个小技能，管住 AI 写代码：先追问需求、查 bug 不许猜、评审分开看。
+  who: 用 AI 长期维护项目的人
+  note: 追问没有上限，可能很多；和 Claude Code 自带的 code-review 重名
+  post: /2026/12/09/mattpocock-skills-guide/
+- name: fast-jev-compaction
+  level: 可以试试
+  basis: 实测过
+  what: Claude Code 压缩上下文时，只删用完的工具记录，不重写摘要。
+  who: 经常开长会话、工具调用多的人
+  note: 只测过一次，还是理想场景；要有 TypeSafe 的 Key
+  post: /2026/10/10/jev-winnow-fast-jev-compaction/
+- name: Winnow
+  level: 先观望
+  basis: 实测过
+  what: 大段输出进 Claude Code 上下文之前先筛一遍，省 token。
+  who: 想省 token、愿意折腾的人
+  note: 13 天只省下约 10 万 token，藏起来的内容有 31% 又被要了回去
+  post: /2026/10/10/jev-winnow-fast-jev-compaction/
+- name: mysql_mcp_server
+  url: https://github.com/designcomputer/mysql_mcp_server
+  level: 已换掉
+  basis: 实测过
+  what: 让 AI 直接查 MySQL 数据库。
+  who: 只有一个 MySQL、只想让 AI 读读表的人
+  note: 只支持 MySQL，密码明文写在配置里；我已换成 DBX
+  post: /2026/04/07/mysql-mcp-server-guide/
