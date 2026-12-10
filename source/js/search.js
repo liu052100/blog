@@ -72,8 +72,11 @@
     if (!opened) return;
     opened = false;
     document.body.style.overflow = '';
-    anzhiyu.animateOut($('#local-search .search-dialog'), 'search_close .5s');
-    anzhiyu.animateOut($('#search-mask'), 'to_hide .5s');
+    // 不用主题的 animateOut：它等动画结束事件才隐藏，事件没来弹窗就关不掉
+    [$('#local-search .search-dialog'), $('#search-mask')].forEach(el => {
+      el.style.animation = '';
+      el.style.display = '';
+    });
     lastFocus && lastFocus.focus();
   };
 

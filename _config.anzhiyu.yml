@@ -133,7 +133,7 @@ CDN:
   internal_provider: local
   third_party_provider: local
   option:
-    local_search: /js/search.js?v=1
+    local_search: /js/search.js?v=2
 
 local_search:
   enable: true
