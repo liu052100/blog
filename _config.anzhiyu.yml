@@ -94,6 +94,11 @@ home_top:
   subTitle: 把复杂问题压到可解决的规模。
   siteText: 1e9.uno
   category:
+    - name: AI 项目雷达
+      path: /radar/
+      shadow: var(--anzhiyu-shadow-border)
+      class: purple
+      icon: anzhiyu-icon-rocket
     - name: Claude Code
       path: /tags/Claude-Code/
       shadow: var(--anzhiyu-shadow-blue)
@@ -127,10 +132,17 @@ footer:
 CDN:
   internal_provider: local
   third_party_provider: local
+  option:
+    local_search: /js/search.js?v=1
+
+local_search:
+  enable: true
+  preload: false
 
 # 浏览器推送（新文章提醒）：导航栏小铃铛 + iPhone 添加到主屏幕所需的清单，后端在 push/server.js
 inject:
   head:
+    - <link rel="stylesheet" href="/css/custom.css?v=1">
     - <link rel="manifest" href="/manifest.json">
     - <link rel="apple-touch-icon" href="/img/push/icon-180.png">
   bottom:

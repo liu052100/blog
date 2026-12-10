@@ -1,5 +1,6 @@
 ---
 title: Claude Code 终极版 FAQ 指南：Windows 安装与常见问题全解
+description: Claude Code 在 Windows 上的安装步骤和常见问题（转载整理自 LINUX DO）：终端环境、图片粘贴、MCP 无法使用、自定义 API 接入等。
 cover: /img/covers/claude-code-faq-guide.webp
 date: 2026-04-07 18:00:00
 tags:

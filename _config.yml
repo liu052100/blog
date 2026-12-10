@@ -68,6 +68,9 @@ exclude:
 ignore:
 
 theme: anzhiyu
+# 站内搜索数据（scripts/seo.js 生成）
+search:
+  path: search.json
 
 deploy:
   type: ''

@@ -1,5 +1,6 @@
 ---
 title: 我好几个月都把 Claude Code 用错了：这 40 个实践彻底改变了我的工作流
+description: Suryansh Tiwari 总结的 40 条 Claude Code 实践（转载整理）：从别名、状态栏等基础配置，到上下文管理、计划模式和提速技巧。
 cover: /img/covers/claude-code-40-practices.webp
 date: 2026-03-24 12:00:00
 tags:

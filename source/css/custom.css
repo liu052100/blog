@@ -1,0 +1,24 @@
+/* 本站自己的样式补丁（主题在 node_modules 里，不能直接改） */
+
+/* 备案号：主题默认浅灰，白底上看不清 */
+#footer-wrap .footer_custom_text a { color: var(--anzhiyu-secondtext); }
+
+/* 首页分类按钮从 3 个变 4 个；小屏只放得下前 2 个 */
+.categoryItem { width: calc(25% - .375rem); }
+.categoryItem:hover { width: 40%; }
+a.categoryButton.purple { background: linear-gradient(to right, #6a5cff, #b06bff); background-size: 200%; }
+[data-theme="dark"] a.categoryButton.purple { background: linear-gradient(to right, #4a3bd1, #8a46d8); background-size: 200%; }
+@media screen and (max-width: 1200px) {
+  .categoryGroup .categoryItem:nth-child(4) { display: none; }
+}
+
+/* 站内搜索 */
+#local-search-results { max-height: 55vh; overflow-y: auto; color: var(--anzhiyu-secondtext); }
+#local-search .search-hit { display: block; margin-bottom: 10px; padding: 10px 14px; border: var(--style-border); border-radius: 8px; color: var(--anzhiyu-fontcolor); }
+#local-search .search-hit:hover, #local-search .search-hit:focus-visible { border-color: var(--anzhiyu-main); }
+#local-search .search-hit p { margin: 4px 0 0; font-size: .9rem; line-height: 1.6; color: var(--anzhiyu-secondtext); overflow-wrap: anywhere; }
+#local-search .search-hit mark { background: none; color: var(--anzhiyu-main); font-weight: 700; }
+#local-search input { border: var(--style-border-always); border-radius: 8px; background: var(--anzhiyu-secondbg); color: var(--anzhiyu-fontcolor); }
+@media screen and (max-width: 768px) {
+  #local-search-results { max-height: calc(100dvh - 160px); }
+}

@@ -1,5 +1,6 @@
 ---
 title: MySQL MCP Server：让 AI 助手直接操作你的数据库
+description: 用 mysql_mcp_server 让 Claude Code 等 AI 工具直接查询 MySQL：安装、配置和只读账号等安全做法。我现在已改用 DBX，本文留作参考。
 cover: /img/covers/mysql-mcp-server-guide.webp
 date: 2026-04-07 20:00:00
 tags:

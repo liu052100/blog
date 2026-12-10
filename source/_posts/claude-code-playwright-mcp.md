@@ -1,5 +1,6 @@
 ---
 title: Playwright MCP：让 Claude Code 直接操控浏览器
+description: 给 Claude Code 装上微软官方的 Playwright MCP，让它直接操控浏览器：安装配置、可用工具，以及测试、调试、采集等五个实战场景。
 cover: /img/covers/claude-code-playwright-mcp.webp
 date: 2026-04-09 20:00:00
 tags:

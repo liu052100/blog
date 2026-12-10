@@ -1,5 +1,6 @@
 ---
 title: 在 Claude Code 里调用 Codex：从 CCG、MCP 到 mcp-server 被删之后
+description: 怎么在 Claude Code 里调用 Codex：从 CCG 工作流、MCP 服务，到 Codex 删掉 mcp-server 之后改用 codex exec 的完整经过。
 cover: /img/covers/claude-code-call-codex.webp
 date: 2026-09-23 10:40:00
 tags:

@@ -1,5 +1,6 @@
 ---
 title: 用 Jev 给 Claude Code 省上下文：Winnow 在门口拦，fast-jev-compaction 在压缩时清
+description: 用 Jev 给 Claude Code 省上下文：Winnow 和 fast-jev-compaction 两个插件怎么工作，13 天真实数据，值不值得装。
 cover: /img/covers/jev-winnow-fast-jev-compaction.webp
 date: 2026-10-10 10:30:00
 tags:

@@ -1,5 +1,6 @@
 ---
 title: 从 mysql_mcp_server 换到 DBX：让 AI 直接用数据库客户端里现成的连接
+description: 为什么从 mysql_mcp_server 换到 DBX：让 AI 直接用数据库客户端里现成的连接，附 Claude Code 接入方法、权限设置和七个实际踩坑。
 cover: /img/covers/dbx-mcp-guide.webp
 date: 2026-10-10 17:00:00
 tags:

@@ -1,5 +1,6 @@
 ---
 title: magic-api-mcp-node：让 Claude Code 直接操作 magic-api 接口
+description: 让 Claude Code 直接操作 magic-api 接口的开源 MCP 服务：25 个工具，5 分钟接入，附 Windows 和 macOS 配置方法与常见问题排查。
 cover: /img/covers/magic-api-mcp-node.webp
 date: 2026-05-12 20:00:00
 tags:
